@@ -1,0 +1,7 @@
+# Quantum Kinematics as a Principal \(U(1)\) Bundle: From Berry Transport to Lattice \(U(1)\) Flux on the Diamond Network
+
+**Abstract.** We give a complete, kinematic identification between the universal \(U(1)\) structure of quantum mechanics and the \(U(1)\) gauge structure assigned to nodes and edges of a diamond lattice model. The construction is rigorous and self-contained: we build a principal \(U(1)\) bundle \(L_N\to T^N\) (parameter torus) by strict descent in triangular gauge, exhibit its curvature \(F\) and Chern class, and show it is canonically isomorphic to the Berry frame bundle \(S_{\rm gs}\) of a gapped ground-state line bundle \(E_{\rm gs}\). Kato Schrödinger evolution (or adiabatic ground‑band evolution) implements horizontal parallel transport. Wilson-loop phases in the lattice model equal Berry holonomies, and the coarse-graining condition is characterized by the algebraic criterion \(N\in\mathrm{Im}(\wedge^2 M)\) (Smith-normal-form divisibility). The construction is kinematic: it constrains but does not specify dynamics beyond horizontal transport.
+
+Units/conventions: \(\hbar\) kept explicit; dots mean \(d/ds\) along a path.
+
+**Significance.** The result ensures that a lattice \(U(1)\) flux theory on the diamond graph has a faithful prequantum/kinematic realization: curvature, holonomy, and integrality match Berry geometry exactly. This provides nontrivial, falsifiable checks for models built on destructive interference and renormalization arguments, while keeping dynamics modular.
