@@ -10,7 +10,7 @@ Equivalently \(N\in\mathrm{Im}(\wedge^2 M)\).
 \[
 \tilde N:=U^\top N U\ \text{satisfies}\quad \tilde N_{i\alpha}=0\ (1\le i\le r<\alpha\le N),\quad d_i d_j\mid \tilde N_{ij}\ (1\le i<j\le r).
 \]
-Then \(N'=(V^\top \tilde N_{1:r,1:r} V)/(d_i d_j)\) is integer and skew. Local potentials satisfy \(B^*(A'_\beta)=A_\alpha+d\lambda_{\alpha\beta}\).
+Then \(N'=(V^\top \tilde N_{1:r,1:r} V)/(d_i d_j)\) is integer and skew.
 
 Curvature equality \(B^*(F')=F\) implies local potentials satisfy
 \[
